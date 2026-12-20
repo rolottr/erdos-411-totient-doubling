@@ -1,0 +1,16 @@
+SELF-TEST PASS: both planted failures caught deterministically.
+Claim 1 (parity & small seeds, 1 <= n <= 2000, 12 steps): HOLDS
+Claim 2 (r=1 impossibility, m <= 3000): HOLDS
+Claim 3 (odd-part formula & stepVal classification, odd u <= 2000): HOLDS
+Claim 4 (Cambie family {2,3,5,7,35,47} & transient family 2^a*3^b): HOLDS
+Claim 5 (r=2 totient equivalence, prime/cyclic structure, odd u <= 10000): HOLDS
+Claim 6 (r=2 complete classification for omega(M) <= 5: only {5,35} prime): HOLDS
+Claim 7 (r>=3 exponent-independent bound p > 10^60 via 3-adic dichotomy; Range1=1.407183>1.347826, Range2A=1.335112>1.333333, Range2B=1.374597>1.333333): HOLDS
+ALL CHECKS PASSED
+Running as unit: job-d5387dcce0944be28d6e7b5f16679d4f.service; invocation ID: 2eec72f74fe7479b9744f14117d6b7ad
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 245ms
+CPU time consumed: 243ms
+Memory peak: 1.4M
+Memory swap peak: 0B

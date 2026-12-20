@@ -1,0 +1,9 @@
+SIEVE_DONE max_n=2000000000 time=5.444s
+DIRECT_HIT r=2 min_u=1 cycle=[1,3]
+DIRECT_HIT r=2 min_u=5 max_u=7
+DIRECT_HIT r=2 min_u=35 max_u=47
+DIRECT_DONE odd_u_le=50000000 hits=3 time=3.493s
+BOTTLENECK_HIT r=2 p=7 pe=7 u0=5
+BOTTLENECK_HIT r=2 p=47 pe=47 u0=35
+BOTTLENECK_DONE pe_le=2000000000 pp_tested=24558652 hits=2 time=1.370s
+CERTIFIED_NO_NEW_CYCLES direct_odd_u_le=50000000 bottleneck_pe_le=2000000000

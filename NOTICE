@@ -1,0 +1,6 @@
+Erdős Problem #411 — Lean 4 Partial Theorems on Iterated Totient Doubling Cycles
+Copyright 2026 Nicolas Fernando Martini
+
+The function `g` and predicate `IsEventualDoubling` follow google-deepmind/formal-conjectures
+(FormalConjectures/ErdosProblems/411.lean, commit e688457d92e4b8e29c5b1d9929df72c01d00191a),
+licensed under Apache-2.0.

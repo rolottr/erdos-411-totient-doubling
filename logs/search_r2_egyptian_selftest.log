@@ -1,0 +1,5 @@
+SOL k=1 primes=[5] M=5 p=7 p_prime=1
+SOL k=2 primes=[5,7] M=35 p=47 p_prime=1
+SOL k=3 primes=[5,7,37] M=1295 p=1727 p_prime=0
+SOL k=4 primes=[5,7,37,1297] M=1679615 p=2239487 p_prime=0
+SELF-TEST PASS (exact k=1..4 verified + planted failure caught)

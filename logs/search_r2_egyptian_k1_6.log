@@ -1,0 +1,10 @@
+SOL k=1 primes=[5] M=5 p=7 p_prime=1
+SUMMARY k=1 sols=1 prime_hits=1 nodes=1 overflow_skips=0 time=0.0000s
+SOL k=2 primes=[5,7] M=35 p=47 p_prime=1
+SUMMARY k=2 sols=1 prime_hits=1 nodes=1 overflow_skips=0 time=0.0000s
+SOL k=3 primes=[5,7,37] M=1295 p=1727 p_prime=0
+SUMMARY k=3 sols=1 prime_hits=0 nodes=2 overflow_skips=0 time=0.0000s
+SOL k=4 primes=[5,7,37,1297] M=1679615 p=2239487 p_prime=0
+SUMMARY k=4 sols=1 prime_hits=0 nodes=5 overflow_skips=0 time=0.0000s
+SUMMARY k=5 sols=0 prime_hits=0 nodes=27 overflow_skips=0 time=0.0000s
+SUMMARY k=6 sols=0 prime_hits=0 nodes=443 overflow_skips=0 time=0.0016s
