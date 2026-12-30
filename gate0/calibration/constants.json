@@ -1,0 +1,12 @@
+{
+  "constants": {
+    "digits": "280",
+    "limit": "20000",
+    "max_factors": "6",
+    "powers": "577",
+    "tested": "3627",
+    "width": "120"
+  },
+  "script": "verify.py",
+  "script_sha256": "db30e38bfe33bb451c0e7da22b0f29645023ba9b927c574abc5cb5748f6f35f3"
+}

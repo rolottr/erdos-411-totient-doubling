@@ -4,3 +4,8 @@ Copyright 2026 Nicolas Fernando Martini
 The function `g` and predicate `IsEventualDoubling` follow google-deepmind/formal-conjectures
 (FormalConjectures/ErdosProblems/411.lean, commit e688457d92e4b8e29c5b1d9929df72c01d00191a),
 licensed under Apache-2.0.
+
+The definition of Cambie in Erdos411/Reduction.lean reproduces the type of
+erdos_411.variants.cambie from the same upstream file at commit
+afa871bc41c37d66121cea679f4e2c3553ac5e7a, adapted to the local g.
+Copyright 2026 The Formal Conjectures Authors. Licensed under Apache-2.0.

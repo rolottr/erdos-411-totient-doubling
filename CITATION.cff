@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 title: "Lean 4 Partial Theorems on Iterated Totient Doubling Cycles (Erdős Problem #411)"
 type: software
-version: "0.1.0"
-date-released: "2026-12-20"
+version: "0.2.0"
+date-released: "2026-12-30"
 license: "Apache-2.0"
 repository-code: "https://github.com/rolottr/erdos-411-totient-doubling"
 authors:
@@ -12,15 +12,16 @@ authors:
     email: "nmartini.dev@gmail.com"
     alias: "rolottr"
 abstract: >-
-  Lean 4 formalization of structural theorems on Erdős Problem #411 (g(n) = n + phi(n)):
-  r = 1 impossibility, valuation-budget and prime-power bottleneck reductions, full
-  period-2 classification under an eventual omega(oddPart) <= 4 tail bound, and an
-  unconditional exponent-independent bottleneck prime lower bound p > 10^60 for all
-  periods r >= 3, paired with bounded C cycle and Egyptian-fraction searches. The general
-  conjectures remain open.
+  Lean 4 proves an equivalence between the Cambie orbit-entry conjecture
+  for Erdős problem 411 and two arithmetic exclusions. The formalization
+  classifies period two under an eventual bound of six distinct odd prime
+  factors, restricts the seven-factor case, and bounds the period and
+  exponent in terms of the drop prime. Separate programs check finite
+  searches and prime bounds for periods three through five. The unrestricted
+  conjecture remains open.
 keywords:
   - Erdős problems
-  - Erdős #411
+  - "Erdős #411"
   - Lean 4
   - Euler totient
   - OEIS A383044

@@ -1,0 +1,30 @@
+{
+  "constants": {
+    "lemma_bot_checks": "1000",
+    "lemma_chain_checks": "1663",
+    "lemma_inv_checks": "1135",
+    "r2_omega5_nodes": "33",
+    "r2_omega6_nodes": "459",
+    "r2_omega8_q1ge7_nodes": "1758",
+    "r3_caseA_prod": "1.426971",
+    "r3_caseB_a0": "0.256745",
+    "r3_caseB_a1": "0.363540",
+    "r3_caseB_prod": "1.333477",
+    "r3_exp": "695",
+    "r4_NN_a0": "0.147929",
+    "r4_NN_a1": "0.162713",
+    "r4_NN_a2": "0.297147",
+    "r4_NN_prod": "1.333883",
+    "r4_NY_prod": "1.451305",
+    "r4_YN_prod": "1.497743",
+    "r4_YY_prod": "1.419928",
+    "r4_exp": "38000",
+    "rhs_large": "1.33333334",
+    "smooth_r3_exp": "85",
+    "smooth_r4_exp": "1809",
+    "smooth_r5_exp": "34633",
+    "y_split": "37"
+  },
+  "script": "verify.py",
+  "script_sha256": "14d5331125367f0d4295e8bbb3d136b8b2f5a83031f6a8a7125e517e83f08830"
+}

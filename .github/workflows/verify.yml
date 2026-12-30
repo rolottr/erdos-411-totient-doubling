@@ -6,16 +6,27 @@ on:
     tags: ["v*"]
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   verify:
     runs-on: ubuntu-latest
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
+      - name: Check release files
+        run: sha256sum --check SHA256SUMS
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
       - name: Install elan
         run: |
           curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
       - name: Fetch Mathlib cache
         run: lake exe cache get
-      - name: Verify Lean 4 proofs and checks
-        run: bash verify.sh
+      - name: Replay Lean proofs, audit axioms and run computational checks
+        run: ./verify.sh
+      - name: Check for changes to tracked files
+        run: git diff --exit-code
